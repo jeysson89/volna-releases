@@ -1,4 +1,4 @@
-Релиз: APK в volna-releases отправляется коммитом, как ждёт его workflow
+Релиз: описание берётся из аннотации тега
 
 
-Commit: 8b93c4b8acd3fa38bd802652aecc588315f9ad2b
+Commit: 8c76fd097da2794e441f70b0700816eb6f508171
